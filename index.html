@@ -3,31 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MazeShot</title>
-<meta name="description" content="迷路を走って、塗って、ゴールをめざす。最大 10 人で遊ぶ、迷路 × ペイント銃のオンライン対戦ゲーム MazeShot の公式サイト。">
+<title>MazeShot 公式サイト</title>
+<meta name="description" content="迷路を走って、塗って、ゴールをめざす。最大 10 人で遊ぶ、迷路とペイント銃のオンライン対戦ゲーム MazeShot の公式サイトです。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MazeShot">
-<meta property="og:title" content="MazeShot">
-<meta property="og:description" content="迷路を走って、塗って、ゴールをめざす。最大 10 人で遊ぶ、迷路 × ペイント銃のオンライン対戦ゲーム MazeShot の公式サイト。">
+<meta property="og:title" content="MazeShot 公式サイト">
+<meta property="og:description" content="迷路を走って、塗って、ゴールをめざす。最大 10 人で遊ぶ、迷路とペイント銃のオンライン対戦ゲーム MazeShot の公式サイトです。">
 <meta property="og:url" content="https://sav0n-dev.github.io/">
 <meta property="og:image" content="https://sav0n-dev.github.io/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#2a2440">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="img/icon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=9c333496">
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=774eb2a5">
 <script>try{var l=localStorage.getItem('ms.lang')||((navigator.language||'ja').slice(0,2)==='ja'?'ja':'en');document.documentElement.dataset.lang=l;document.documentElement.lang=l}catch(_){}</script>
 </head>
-<body>
+<body class="home">
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="img/icon-64.png" alt="" width="36" height="36"><span>MazeShot</span></a>
-    <nav><a href="index.html" aria-current="page"><span lang="ja">ゲーム紹介</span><span lang="en">Game</span></a><a href="contact.html"><span lang="ja">お問い合わせ</span><span lang="en">Contact</span></a><a href="terms.html"><span lang="ja">規約など</span><span lang="en">Legal</span></a></nav>
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="MazeShot" width="1000" height="201"></a>
+    <nav aria-label="メニュー"><a href="index.html" aria-current="page"><span lang="ja">ゲーム紹介</span><span lang="en">Game</span></a><a href="contact.html"><span lang="ja">お問い合わせ</span><span lang="en">Contact</span></a><a href="terms.html"><span lang="ja">規約・ポリシー</span><span lang="en">Legal</span></a></nav>
     <div class="lang" role="group" aria-label="Language">
-      <button type="button" data-set="ja">日本語</button><button type="button" data-set="en">EN</button>
+      <button type="button" data-set="ja">日本語</button><span aria-hidden="true">/</span><button type="button" data-set="en">English</button>
     </div>
   </div>
 </header>
@@ -36,84 +36,79 @@
 <section class="hero">
   <div class="wrap">
     <img class="logo" src="img/logo.png" alt="MazeShot" width="1000" height="201">
-    <h1><span lang="ja">迷路を走って、塗って、<br>ゴールをめざす。</span><span lang="en">Run the maze. Paint it.<br>Reach the goal first.</span></h1>
-    <p class="lead"><span lang="ja">最大 10 人で遊ぶ、迷路 × ペイント銃のオンライン対戦ゲーム</span><span lang="en">An online battle game of mazes and paint guns for up to 10 players</span></p>
-    <div class="cta">
-      <span class="badge"><span lang="ja">Steam（Windows）で近日公開</span><span lang="en">Coming soon to Steam (Windows)</span></span>
-      <a class="btn ghost" href="#trailer"><span lang="ja">トレーラーを見る</span><span lang="en">Watch the trailer</span></a>
-    </div>
+    <p class="catch"><span lang="ja">迷路を走って、塗って、ゴールをめざす。</span><span lang="en">Run the maze. Paint it. Reach the goal first.</span></p>
+    <p class="lead"><span lang="ja">最大 10 人で遊ぶ、迷路とペイント銃のオンライン対戦ゲーム</span><span lang="en">An online battle game of mazes and paint guns for up to 10 players</span></p>
+    <p class="release"><span lang="ja">Steam（Windows）にて近日配信予定</span><span lang="en">Coming soon to Steam (Windows)</span></p>
+    <a class="btn" href="#trailer"><span lang="ja">トレーラーを見る</span><span lang="en">Watch the trailer</span></a>
   </div>
 </section>
 
-<section class="band" id="about">
+<section class="sec" id="about">
   <div class="wrap">
-    <h2><span lang="ja">どんなゲーム？</span><span lang="en">What is MazeShot?</span></h2>
-    <p class="sub"><span lang="ja">かわいいキャラで、迷路のどこかにあるゴールを早い者勝ちでめざす、一人称視点の対戦ゲームです。</span><span lang="en">A first-person battle game where cute characters race to a goal hidden somewhere in the maze.</span></p>
-    <div class="grid3"><article class="feat"><img src="img/goal.jpg" alt="" loading="lazy" width="1000" height="563"><div class="ft"><h3><span lang="ja">迷路のどこかにゴール</span><span lang="en">A goal hidden somewhere in the maze</span></h3><p><span lang="ja">ゴールの場所は毎回ちがいます。迷路の形も、お菓子・岩・草原・雪の景色も試合ごとに変わります。</span><span lang="en">The goal is in a different place every match, and so are the maze and its look: candy, rock, meadow or snow.</span></p></div></article><article class="feat"><img src="img/shoot.jpg" alt="" loading="lazy" width="1000" height="563"><div class="ft"><h3><span lang="ja">ペイント銃で撃ちあう</span><span lang="en">Paint-gun battles</span></h3><p><span lang="ja">撃った色は壁や床に残ります。相手を倒すと足が速くなり、ゴール争いで一気に有利に。</span><span lang="en">Your color stays on the walls and floor. Knock out a rival and you run faster, a big edge in the race to the goal.</span></p></div></article><article class="feat"><img src="img/chara.jpg" alt="" loading="lazy" width="1000" height="563"><div class="ft"><h3><span lang="ja">ゴールと点数で順位</span><span lang="en">Rank by goal and score</span></h3><p><span lang="ja">ゴール・速さ・撃破・鳥などの点数で順位が決まります。撃ちあいが苦手でも、道を見つける力で勝てます。</span><span lang="en">Placement comes from points for the goal, speed, knockouts and birds, so good navigators can win without being sharpshooters.</span></p></div></article></div>
+    <h2 class="center"><span lang="ja">どんなゲーム？</span><span lang="en">About the game</span></h2>
+    <p class="intro"><span lang="ja">かわいいキャラクターで、迷路のどこかにあるゴールを早い者勝ちでめざす、一人称視点の対戦ゲームです。</span><span lang="en">A first-person battle game where cute characters race to a goal hidden somewhere in the maze.</span></p>
+    <div class="row"><img src="img/goal.jpg" alt="" loading="lazy" width="1200" height="675"><div class="txt"><h3><span lang="ja">迷路のどこかに、ゴールがある。</span><span lang="en">Somewhere in the maze, there is a goal.</span></h3><p><span lang="ja">ゴールの場所は試合ごとに変わります。迷路の形も、お菓子・岩・草原・雪の景色も毎回ちがいます。地図とコンパス、そして自分の勘をたよりに、だれよりも早くたどり着いてください。</span><span lang="en">The goal moves every match, and so do the maze and its scenery: candy, rock, meadow or snow. Use the map, the compass and your instincts to get there first.</span></p></div></div><div class="row rev"><img src="img/shoot.jpg" alt="" loading="lazy" width="1200" height="675"><div class="txt"><h3><span lang="ja">ペイント銃で、撃って塗る。</span><span lang="en">Shoot, and paint the maze.</span></h3><p><span lang="ja">撃った色は壁や床に残ります。相手を倒すと足が速くなり、ゴール争いで一気に有利に。曲がり角の先にだれがいるかわからない、迷路ならではの撃ちあいです。</span><span lang="en">Your color stays on the walls and floor. Knock out a rival and you run faster. Every corner could hide an opponent.</span></p></div></div><div class="row"><img src="img/chara.jpg" alt="" loading="lazy" width="1200" height="675"><div class="txt"><h3><span lang="ja">撃ちあいが苦手でも、勝てる。</span><span lang="en">Win without being a sharpshooter.</span></h3><p><span lang="ja">順位はゴール・速さ・撃破・鳥などの点数で決まります。道を見つける力でも、逃げ足でも、見せ場があります。</span><span lang="en">Placement comes from points for the goal, speed, knockouts and birds. Finding the way, or simply running, can win you the match.</span></p></div></div>
   </div>
 </section>
 
-<section class="band dark" id="trailer">
+<section class="sec dark" id="trailer">
+  <div class="wrap narrow">
+    <h2 class="center"><span lang="ja">トレーラー</span><span lang="en">Trailer</span></h2>
+    <video controls preload="none" poster="img/trailer_poster.jpg" playsinline width="1280" height="720"><source src="media/trailer.mp4" type="video/mp4"></video>
+  </div>
+</section>
+
+<section class="sec" id="features">
   <div class="wrap">
-    <h2><span lang="ja">トレーラー</span><span lang="en">Trailer</span></h2>
-    <div class="video"><video controls preload="none" poster="img/trailer_poster.jpg" playsinline width="1280" height="720">
-      <source src="media/trailer.mp4" type="video/mp4"></video></div>
+    <h2 class="center"><span lang="ja">探す・撃つ・走る。どれでも勝ち筋がある</span><span lang="en">Find, shoot or run: every style can win</span></h2>
+    <ul class="tips"><li><img src="img/bird.jpg" alt="" loading="lazy" width="900" height="506"><h3><span lang="ja">鳥の道しるべ</span><span lang="en">Bird guides</span></h3><p><span lang="ja">飛んでいる鳥を撃ち落とすと、ゴールへの道の一部が光ります。</span><span lang="en">Shoot down a bird and part of the path to the goal lights up.</span></p></li><li><img src="img/killfx.jpg" alt="" loading="lazy" width="900" height="506"><h3><span lang="ja">倒すと速くなる</span><span lang="en">Faster with every knockout</span></h3><p><span lang="ja">相手を倒すたびに足が速くなり、最後まで逆転のチャンスがあります。</span><span lang="en">Each knockout makes you faster, so a comeback is always possible.</span></p></li><li><img src="img/maze.jpg" alt="" loading="lazy" width="900" height="425"><h3><span lang="ja">最大 10 人</span><span lang="en">Up to 10 players</span></h3><p><span lang="ja">迷路の大きさは 4 段階。人数が多いほど、迷路も広くなります。</span><span lang="en">Four maze sizes. More players, bigger mazes.</span></p></li></ul>
   </div>
 </section>
 
-<section class="band" id="tricks">
-  <div class="wrap">
-    <h2><span lang="ja">探す・撃つ・走る、どれでも見せ場</span><span lang="en">Find, shoot or run: everyone gets a moment</span></h2>
-    <p class="sub"><span lang="ja">撃ちあいだけで勝負が決まらないように、しくみを重ねています。</span><span lang="en">Layers of mechanics so the fastest trigger finger does not always win.</span></p>
-    <div class="grid3"><article class="feat"><img src="img/bird.jpg" alt="" loading="lazy" width="1000" height="563"><div class="ft"><h3><span lang="ja">鳥の道しるべ</span><span lang="en">Bird guides</span></h3><p><span lang="ja">飛んでいる鳥を撃ち落とすと、ゴールへの道が光ります。</span><span lang="en">Shoot down a bird and part of the path to the goal lights up.</span></p></div></article><article class="feat"><img src="img/killfx.jpg" alt="" loading="lazy" width="1000" height="563"><div class="ft"><h3><span lang="ja">倒すと速くなる</span><span lang="en">Knockouts make you faster</span></h3><p><span lang="ja">相手を倒すたびに足が速くなる。最後まで逆転のチャンスがあります。</span><span lang="en">Every knockout speeds you up, so a comeback is always possible.</span></p></div></article><article class="feat"><img src="img/maze.jpg" alt="" loading="lazy" width="1000" height="473"><div class="ft"><h3><span lang="ja">大きな迷路で最大 10 人</span><span lang="en">Up to 10 players in big mazes</span></h3><p><span lang="ja">迷路の大きさは 4 段階。人数が多いほど迷路も広がります。</span><span lang="en">Four maze sizes. More players, bigger mazes.</span></p></div></article></div>
-  </div>
-</section>
-
-<section class="band tint" id="modes">
-  <div class="wrap split">
+<section class="sec cream" id="modes">
+  <div class="wrap two">
     <div>
       <h2><span lang="ja">ひとりでも、友だちとでも</span><span lang="en">Solo or with friends</span></h2>
-      <div class="grid2"><div class="mini"><h3><span lang="ja">クイックマッチ</span><span lang="en">Quick Match</span></h3><p><span lang="ja">すぐに対戦。人がそろわないときは CPU が入ります。</span><span lang="en">Jump straight in. CPU players fill empty seats.</span></p></div><div class="mini"><h3><span lang="ja">ランク戦</span><span lang="en">Ranked</span></h3><p><span lang="ja">ソロでもデュオでも。8 つのランクで上をめざします。</span><span lang="en">Solo or duo, climb through eight ranks.</span></p></div><div class="mini"><h3><span lang="ja">カスタム</span><span lang="en">Custom</span></h3><p><span lang="ja">部屋のコードで友だちと。チーム戦や観戦もできます。</span><span lang="en">Play with friends using a room code, with teams and spectating.</span></p></div><div class="mini"><h3><span lang="ja">れんしゅう</span><span lang="en">Training</span></h3><p><span lang="ja">射撃場とチュートリアルで、操作をじっくり覚えられます。</span><span lang="en">A shooting range and tutorial to learn the controls at your own pace.</span></p></div></div>
+      <dl class="list"><div><dt><span lang="ja">クイックマッチ</span><span lang="en">Quick Match</span></dt><dd><span lang="ja">すぐに対戦できます。人数が足りないときは CPU が加わります。</span><span lang="en">Jump straight into a match. CPU players fill empty seats.</span></dd></div><div><dt><span lang="ja">ランク戦</span><span lang="en">Ranked</span></dt><dd><span lang="ja">ソロとデュオで、8 つのランクの上位をめざします。</span><span lang="en">Climb eight ranks, solo or as a duo.</span></dd></div><div><dt><span lang="ja">カスタム</span><span lang="en">Custom</span></dt><dd><span lang="ja">部屋のコードで友だちと。チーム戦や観戦もできます。</span><span lang="en">Play with friends using a room code, including teams and spectating.</span></dd></div><div><dt><span lang="ja">れんしゅう</span><span lang="en">Training</span></dt><dd><span lang="ja">射撃場とチュートリアルで、操作を覚えられます。</span><span lang="en">Learn the controls in the shooting range and tutorial.</span></dd></div></dl>
     </div>
-    <figure class="shot"><img src="img/paint.jpg" alt="" loading="lazy" width="816" height="684">
-      <figcaption><span lang="ja">きせかえと「お絵かき」で自分だけのキャラに。描いた絵は対戦相手にも見えます。</span><span lang="en">Make your character your own with outfits and body art that other players can see.</span></figcaption></figure>
+    <figure><img src="img/paint.jpg" alt="" loading="lazy" width="816" height="684">
+      <figcaption><span lang="ja">きせかえと「お絵かき」で、自分だけのキャラクターに。描いた絵は対戦相手にも見えます。</span><span lang="en">Outfits and body art make your character your own, and other players can see what you draw.</span></figcaption></figure>
   </div>
 </section>
 
-<section class="band" id="access">
-  <div class="wrap">
-    <h2><span lang="ja">だれでも遊べるように</span><span lang="en">Made for everyone</span></h2>
-    <div class="grid4"><div class="mini"><h3><span lang="ja">14 の言語</span><span lang="en">14 languages</span></h3><p><span lang="ja">日本語・英語・韓国語・中国語など 14 の言語で遊べます。</span><span lang="en">Play in 14 languages, including Japanese, English, Korean and Chinese.</span></p></div><div class="mini"><h3><span lang="ja">色の見え方に合わせる</span><span lang="en">Color vision support</span></h3><p><span lang="ja">色の見え方に合わせた配色と、色以外の目印。</span><span lang="en">Palettes for different types of color vision, plus marks that do not rely on color.</span></p></div><div class="mini"><h3><span lang="ja">コントローラー対応</span><span lang="en">Controller support</span></h3><p><span lang="ja">キーボードとマウスでも、コントローラーでも。</span><span lang="en">Keyboard and mouse or a controller, your choice.</span></p></div><div class="mini"><h3><span lang="ja">音を目で見る</span><span lang="en">Visual sound cues</span></h3><p><span lang="ja">足音や撃つ音の方向を、画面に表示できます。</span><span lang="en">Show the direction of footsteps and shots on screen.</span></p></div></div>
-  </div>
-</section>
-
-<section class="band tint" id="specs">
-  <div class="wrap">
-    <h2><span lang="ja">動作環境</span><span lang="en">System requirements</span></h2>
-    <table class="spec"><tbody>
-      <tr><th>OS</th><td>Windows 10 / 11（64 bit）</td></tr>
-      <tr><th><span lang="ja">通信</span><span lang="en">Network</span></th><td><span lang="ja">インターネット接続が必要です。学校や職場のネットワークでは、通信が制限されて遊べないことがあります。</span><span lang="en">Internet connection required. School or workplace networks may block the game.</span></td></tr>
-      <tr><th><span lang="ja">配信</span><span lang="en">Platform</span></th><td><span lang="ja">Steam（準備中）</span><span lang="en">Steam (coming soon)</span></td></tr>
-      <tr><th><span lang="ja">言語</span><span lang="en">Languages</span></th><td><span lang="ja">日本語・英語ほか 14 の言語</span><span lang="en">Japanese, English and 12 more</span></td></tr>
-    </tbody></table>
+<section class="sec" id="access">
+  <div class="wrap two">
+    <div>
+      <h2><span lang="ja">だれでも遊べるように</span><span lang="en">Made for everyone</span></h2>
+      <dl class="list"><div><dt><span lang="ja">14 の言語</span><span lang="en">14 languages</span></dt><dd><span lang="ja">日本語・英語・韓国語・中国語など。</span><span lang="en">Including Japanese, English, Korean and Chinese.</span></dd></div><div><dt><span lang="ja">色覚サポート</span><span lang="en">Color vision support</span></dt><dd><span lang="ja">見え方に合わせた配色と、色以外の目印。</span><span lang="en">Adjusted palettes and markers that do not rely on color.</span></dd></div><div><dt><span lang="ja">コントローラー対応</span><span lang="en">Controller support</span></dt><dd><span lang="ja">キーボードとマウスでも、コントローラーでも。</span><span lang="en">Play with keyboard and mouse or a controller.</span></dd></div><div><dt><span lang="ja">音の可視化</span><span lang="en">Visual sound cues</span></dt><dd><span lang="ja">足音や銃声の方向を画面に表示できます。</span><span lang="en">See the direction of footsteps and shots on screen.</span></dd></div></dl>
+    </div>
+    <div>
+      <h2><span lang="ja">動作環境</span><span lang="en">System requirements</span></h2>
+      <dl class="list spec">
+        <div><dt>OS</dt><dd>Windows 10 / 11（64 bit）</dd></div>
+        <div><dt><span lang="ja">通信</span><span lang="en">Network</span></dt><dd><span lang="ja">インターネット接続が必要です。学校や職場のネットワークでは、通信が制限されて遊べない場合があります。</span><span lang="en">An internet connection is required. School or workplace networks may block the game.</span></dd></div>
+        <div><dt><span lang="ja">配信</span><span lang="en">Platform</span></dt><dd><span lang="ja">Steam（配信準備中）</span><span lang="en">Steam (coming soon)</span></dd></div>
+        <div><dt><span lang="ja">言語</span><span lang="en">Languages</span></dt><dd><span lang="ja">日本語・英語ほか、全 14 言語</span><span lang="en">Japanese, English and 12 more</span></dd></div>
+      </dl>
+    </div>
   </div>
 </section>
 
 </main>
 <footer>
   <div class="wrap fgrid">
-    <div class="fcol">
-      <img src="img/logo.png" alt="MazeShot" class="flogo" width="1000" height="201">
-      <p><span lang="ja">開発・運営：Sav0n（個人開発）</span><span lang="en">Developed and operated by Sav0n (solo developer)</span></p>
-      <p><a href="https://x.com/Sav0n_dev" rel="noopener">X @Sav0n_dev</a></p>
+    <div>
+      <p class="fname">MazeShot</p>
+      <p><span lang="ja">開発・運営　Sav0n</span><span lang="en">Developed and operated by Sav0n</span></p>
+      <p><a href="https://x.com/Sav0n_dev" rel="noopener">X（@Sav0n_dev）</a></p>
     </div>
-    <div class="fcol">
+    <div>
       <p class="fh"><span lang="ja">サポート</span><span lang="en">Support</span></p>
-      <a href="contact.html"><span lang="ja">お問い合わせ</span><span lang="en">Contact</span></a>
+      <ul><li><a href="contact.html"><span lang="ja">お問い合わせ</span><span lang="en">Contact</span></a></li></ul>
     </div>
-    <div class="fcol">
-      <p class="fh"><span lang="ja">規約など</span><span lang="en">Legal</span></p>
-      <a href="terms.html"><span lang="ja">利用規約</span><span lang="en">Terms of Service</span></a><a href="privacy.html"><span lang="ja">プライバシーポリシー</span><span lang="en">Privacy Policy</span></a><a href="tokushoho.html"><span lang="ja">特定商取引法に基づく表記</span><span lang="en">Specified Commercial Transactions Act</span></a><a href="shikin.html"><span lang="ja">資金決済法に基づく表示</span><span lang="en">Payment Services Act</span></a>
+    <div>
+      <p class="fh"><span lang="ja">規約・ポリシー</span><span lang="en">Legal</span></p>
+      <ul><li><a href="terms.html"><span lang="ja">利用規約</span><span lang="en">Terms of Service</span></a></li><li><a href="privacy.html"><span lang="ja">プライバシーポリシー</span><span lang="en">Privacy Policy</span></a></li><li><a href="tokushoho.html"><span lang="ja">特定商取引法に基づく表記</span><span lang="en">Specified Commercial Transactions Act</span></a></li><li><a href="shikin.html"><span lang="ja">資金決済法に基づく表示</span><span lang="en">Payment Services Act</span></a></li></ul>
     </div>
   </div>
   <div class="wrap copy">© 2026 Sav0n</div>
