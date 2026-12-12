@@ -50,7 +50,8 @@ h2{font-size:clamp(26px,3.6vw,40px);line-height:1.2;font-weight:800;margin:0 0 1
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px}
 @media (max-width:900px){.grid3,.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:600px){.grid3,.grid4,.grid2{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.grid3,.grid4{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:720px){.grid2{grid-template-columns:minmax(0,1fr)}}
 .feat{background:var(--card);border-radius:22px;overflow:hidden;border:2px solid var(--line);box-shadow:0 6px 0 var(--line);display:flex;flex-direction:column}
 .feat img{aspect-ratio:16/10;object-fit:cover;width:100%}
 .feat .ft{padding:18px 22px 22px}
